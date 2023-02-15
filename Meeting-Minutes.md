@@ -18,3 +18,15 @@ User stories for Sprint 1
 
 Next meeting: February 1st 10PM (first TA meeting)
 
+# Sprint #2
+## Meeting #1 February 15th 2023
+Allocated tasks for all team members.
+Need to discuss and propose 3 new features.
+
+##Meeting #2 February 15th 2023 (TA meeting)
+
+
+
+
+
+
