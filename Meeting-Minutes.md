@@ -21,10 +21,11 @@ Next meeting: February 1st 10PM (first TA meeting)
 # Sprint #2
 ## Meeting #1 February 15th 2023
 Allocated tasks for all team members.
-https://docs.google.com/spreadsheets/d/1NGPd3LcKOMYtZxiCZYADp3lOLxzcUDway6bnKDDc1b8/edit?usp=sharing
-Need to discuss and propose 3 new features.
+> https://docs.google.com/spreadsheets/d/1NGPd3LcKOMYtZxiCZYADp3lOLxzcUDway6bnKDDc1b8/edit?usp=sharing
 
-##Meeting #2 February 15th 2023 (TA meeting)
+  Need to discuss and propose 3 new features.
+
+## Meeting #2 February 15th 2023 (TA meeting)
 
 
 
