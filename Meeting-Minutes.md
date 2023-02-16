@@ -26,6 +26,7 @@ Allocated tasks for all team members.
   Need to discuss and propose 3 new features.
 
 ## Meeting #2 February 15th 2023 (TA meeting)
+Update meeting: Need to separate backend into two parts: front to back and back to front.
 
 
 
