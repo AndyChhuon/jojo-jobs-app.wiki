@@ -39,6 +39,9 @@ Discussed new features:
 * As an admin I would like to manage student/employer accounts and postings
 * As a user... 
 
+## Meeting #4 February 24th 2023 (TA meeting)
+Demo-ed current progress. Need to finish one feature for end of sprint.
 
-
-
+* What's done: Rest api for job posting, job posting template, find jobs page.
+* In progress: figma file for sign up/log in, editing rest api functions
+* To do: Add upload resume button to student profile, update log in/sign up pages with styling, 
