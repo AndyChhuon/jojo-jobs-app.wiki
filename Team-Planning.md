@@ -12,7 +12,7 @@
 Need to propose 3 new features to be approved:
  1. As a student I would like to filter my searched to find what I want more easily
  2. As an admin I would like to manage student/employer accounts and postings 
- 3. As a user...
+ 3. As an employer, I would like to look for students that match my requirements.
 
 - Fill in task allocation spreadsheet: with issue #, task name, and story points (explanation to be put in meeting minutes), Identify some risks related to the user stories indicating their probability, and impact ( You must provide two countermeasures.)
 https://docs.google.com/spreadsheets/d/1NGPd3LcKOMYtZxiCZYADp3lOLxzcUDway6bnKDDc1b8/edit?usp=sharing 
