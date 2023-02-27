@@ -28,8 +28,8 @@ https://docs.google.com/spreadsheets/d/1NGPd3LcKOMYtZxiCZYADp3lOLxzcUDway6bnKDDc
 ***
 ## User stories points and risks 
 
-1. Browsing for available postings
+1. Browsing for available postings (8 story points [see meeting minutes](Meeting-Minutes-Sprint-2))
 * Risks:
 * Countermeasures:
 
-2. Creating and Managing Student Profile
+2. Creating and Managing Student Profile (8 story points [see meeting minutes](Meeting-Minutes-Sprint-2))
