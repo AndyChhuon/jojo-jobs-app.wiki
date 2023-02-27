@@ -36,9 +36,9 @@ Log in/sign up pages, student profile creation form update are in progress.
 * To do: Convert figma files into html/css files to use, create figma file for job posting, job posting template file, link database.
 
 Discussed new features:
-* As a student I would like to filter my searched to find what I want more easily
-* As an admin I would like to manage student/employer accounts and postings
-* As a user... 
+* As a student, I would like to filter my searched to find what I want more easily.
+* As an admin, I would like to manage student/employer accounts and postings.
+* As an employer, I want to look for students that match my requirements.
 
 ## Meeting #4 February 24th 2023 (TA meeting)
 Demo-ed current progress. Need to finish one feature for end of sprint.
