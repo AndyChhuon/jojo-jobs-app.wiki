@@ -29,9 +29,9 @@ https://docs.google.com/spreadsheets/d/1NGPd3LcKOMYtZxiCZYADp3lOLxzcUDway6bnKDDc
 ## User stories points and risks 
 
 1. Browsing for available postings (8 story points [see meeting minutes](Meeting-Minutes-Sprint-2))
-* Risks, probability, impact: One of the risks is an unorganized list of postings. It is currently highly probable as we do not have any ways to filter and organize the added postings. The impact of this would be that users would not be able to find relevant job postings that do exist on the page.
+* Risks, probability, impact: 
 * Countermeasures:
 
 2. Creating and Managing Student Profile (8 story points [see meeting minutes](Meeting-Minutes-Sprint-2))
-* Risks:
-* Countermeasures:
+* Risks: There exists a risk of wrongful information entered while creating a profile. This is highly probable as we have no way to authenticate created accounts.
+* Countermeasures: Implement an authentication system or ask for admin approval for every account created.
