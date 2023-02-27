@@ -6,4 +6,5 @@
  Sprint 2
 * [Meeting minutes](Meeting-Minutes-Sprint-2)
 * [Sprint 2 Deliverables](Sprint-2-Deliverables)
-* [Task breakdown and planning](Task-breakdown)
+  * Task breakdown 
+  * User stories points and risks 
