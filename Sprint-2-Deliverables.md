@@ -32,7 +32,7 @@ https://docs.google.com/spreadsheets/d/1NGPd3LcKOMYtZxiCZYADp3lOLxzcUDway6bnKDDc
 ## User stories points and risks 
 
 1. Browsing for available postings (8 story points [see meeting minutes](Meeting-Minutes-Sprint-2))
-* Risks: There exists a risk of wrongful or unexpected CRUD operations on the Job Posts API.
+* Risks: There exists a risk of wrongful or unexpected CRUD operations on the Job Posts API. This is highly probably if the proper precautions are not taken.
 * Countermeasures: Ensure to restrict the API to our domain and add authentication before allowing CRUD operations.
 
 2. Creating and Managing Student Profile (8 story points [see meeting minutes](Meeting-Minutes-Sprint-2))
