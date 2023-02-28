@@ -20,7 +20,9 @@ You should be able to create a new profile with an account and edit existing acc
 
 ### 3. Implementing search bar for job postings
 You should be able to search for specific job postings.
-* TASKS
+* Create search bar and implement with HTML/CSS.
+* Implement search bar with MongoDB's Atlas search to query for keywords.
+* Display job postings related to keyword.
 
 
 The following excel sheet contains user stories, tasks, story points and assignees:
