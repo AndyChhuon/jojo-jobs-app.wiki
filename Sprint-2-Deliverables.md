@@ -7,6 +7,7 @@
 * Create job postings database 
 * Link database to front and back end and implement add/edit/delete functions
 
+
 ### 2. Creating and Managing Student Profile
 You should be able to create a new profile with an account and edit existing accounts.
 * Create Log in/Sign up pages design for students and implement with HTML/CSS.
@@ -31,8 +32,8 @@ https://docs.google.com/spreadsheets/d/1NGPd3LcKOMYtZxiCZYADp3lOLxzcUDway6bnKDDc
 ## User stories points and risks 
 
 1. Browsing for available postings (8 story points [see meeting minutes](Meeting-Minutes-Sprint-2))
-* Risks, probability, impact: 
-* Countermeasures:
+* Risks: There exists a risk of wrongful or unexpected CRUD operations on the Job Posts API.
+* Countermeasures: Ensure to restrict the API to our domain and add authentication before allowing CRUD operations.
 
 2. Creating and Managing Student Profile (8 story points [see meeting minutes](Meeting-Minutes-Sprint-2))
 * Risks: There exists a risk of wrongful information entered while creating a profile. This is highly probable as we have no way to authenticate created accounts.
