@@ -2,7 +2,7 @@
 ## Meeting #1 February 15th 2023
 Allocated tasks for all team members.
 
-See [Tasks allocated](Team-Planning)
+See [Tasks allocated](Team-Planning-Sprint-2)
 
   Need to discuss and propose 3 new features.
 
