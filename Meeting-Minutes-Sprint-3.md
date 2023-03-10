@@ -29,6 +29,5 @@ We will be working on more user stories as time goes on.
 
 
 ## Meeting #2 February 10th 2023 (TA meeting)
-
-
+Update progress meeting: Need make the design more cohesive and finish the student profile and apply user stories.
 
