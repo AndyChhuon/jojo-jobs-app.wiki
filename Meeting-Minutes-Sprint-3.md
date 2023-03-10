@@ -1,6 +1,7 @@
 # Sprint #3
 ## Meeting #1 February 8th 2023
 Discussed this sprint's tasks.
+See [Tasks](Team-Planning-Sprint-3)
 
 To do: 
 - Finish student profiles (priority)
