@@ -28,3 +28,5 @@ What's left:
 #### d) As a user, I want to have a notification center page to see my notifs.
  * Implement and design page
  * Link it for notifs
+
+Acceptance tests:
