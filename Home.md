@@ -9,3 +9,4 @@ User can search for jobs by name and location. The related job posts will then b
 User can input a job description, company name, job position, and other details. This information will be visible to applicants, through which they can apply for the job.<br /><br />
 **4. The software shall match job posts with applicants' CVs.** <br />
 User (employer) can have their job post be matched with an array of applicants who've opted to upload their CV.
+
