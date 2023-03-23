@@ -29,4 +29,3 @@ What's left:
  * Implement and design page
  * Link it for notifs
 
-Acceptance tests:
