@@ -59,3 +59,6 @@ Update progress meeting. Presented edit/delete/view profile, UI changes, search 
 
 ## Meeting #5 March 22nd 2023 
 
+## Meeting #6 March 24th 2023 (TA meeting)
+Updated progress. Core features are almost done, need to finalize notification page. Will need to look into SonarQube for code analysis for next sprint.
+
