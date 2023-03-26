@@ -1,0 +1,44 @@
+## Task Breakdown
+
+### 4. As an employer, I would like to add and manage postings to the system
+  With an employer account, you should be able to add/edit/delete job postings
+* task
+
+### 5. As a student, I can apply to an employer's posting and get informed for an interview
+  With a student account, you can use the apply button, upload your documents and submit an application to an available job posting.
+* task
+
+### 6. As a user, I want to have a page where I can see my notifications
+You should be able to see the notification received on its designated page
+* Create a notification center design and get it approved.
+* Implement design in HTML/CSS
+* Add and update implemented design to website as a page in react
+
+### 7. As a user, I should only be able to login if my credentials are correct
+As a user, you can only log in if the correct email and password is inputted.
+* task
+
+The following excel sheet contains user stories, tasks, story points and assignees:
+https://docs.google.com/spreadsheets/d/1NGPd3LcKOMYtZxiCZYADp3lOLxzcUDway6bnKDDc1b8/edit?usp=sharing 
+***
+## User stories points and risks 
+
+4. As an employer, I would like to add and manage postings to the system (3 story points [see meeting minutes](Meeting-Minutes-Sprint-3))
+* Risks:
+
+* Countermeasures: 
+
+5. 5. As a student, I can apply to an employer's posting and get informed for an interview (8 story points [see meeting minutes](Meeting-Minutes-Sprint-3))
+* Risks: 
+
+* Countermeasures: 
+
+6. As a user, I want to have a page where I can see my notifications (8 story points [see meeting minutes](Meeting-Minutes-Sprint-3))
+* Risks:
+
+* Countermeasures: 
+
+7. As a user, I should only be able to login if my credentials are correct (5 story points [see meeting minutes](Meeting-Minutes-Sprint-3))
+* Risks: 
+
+* Countermeasures: 
