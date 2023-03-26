@@ -33,7 +33,7 @@ https://docs.google.com/spreadsheets/d/1NGPd3LcKOMYtZxiCZYADp3lOLxzcUDway6bnKDDc
 
 * Countermeasures: 
 
-5. 5. As a student, I can apply to an employer's posting and get informed for an interview (8 story points [see meeting minutes](Meeting-Minutes-Sprint-3))
+5. As a student, I can apply to an employer's posting and get informed for an interview (8 story points [see meeting minutes](Meeting-Minutes-Sprint-3))
 * Risks: 
 
 * Countermeasures: 
