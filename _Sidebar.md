@@ -12,3 +12,5 @@
  Sprint 3
 * [Meeting minutes](Meeting-Minutes-Sprint-3)
 * [Sprint 3 Deliverables](Sprint-3-Deliverables)
+  * Task breakdown 
+  * User stories points and risks 
