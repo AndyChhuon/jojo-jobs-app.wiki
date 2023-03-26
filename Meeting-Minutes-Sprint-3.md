@@ -13,7 +13,7 @@ To do:
 
 User story 4: As an employer, I would like to add and manage postings to the system
 
-Story points: 5
+Story points: 3
 
 Similar work to what we have worked with during previous sprint. We only need to create the create/edit postings and linking to database.
 
