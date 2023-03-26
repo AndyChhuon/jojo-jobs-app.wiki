@@ -29,14 +29,14 @@ https://docs.google.com/spreadsheets/d/1NGPd3LcKOMYtZxiCZYADp3lOLxzcUDway6bnKDDc
 ## User stories points and risks 
 
 4. As an employer, I would like to add and manage postings to the system (3 story points [see meeting minutes](Meeting-Minutes-Sprint-3))
-* Risks:
+* Risks: There exists a risk of entering invalid information.
 
-* Countermeasures: 
+* Countermeasures: Implement authentication measures and/or ensure correct formatting is used.
 
 5. As a student, I can apply to an employer's posting and get informed for an interview (8 story points [see meeting minutes](Meeting-Minutes-Sprint-3))
-* Risks: 
+* Risks: There exists a risk that the user will not receive the notification or will not see it.
 
-* Countermeasures: 
+* Countermeasures: Implement email alerts as back up to ensure user sees alert.
 
 6. As a user, I want to have a page where I can see my notifications (8 story points [see meeting minutes](Meeting-Minutes-Sprint-3))
 * Risks:
