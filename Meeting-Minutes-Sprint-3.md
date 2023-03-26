@@ -58,6 +58,7 @@ This feature requires token authentication, needs research to work on it.
 Update progress meeting. Presented edit/delete/view profile, UI changes, search function and obtained more information on testing. 
 
 ## Meeting #5 March 22nd 2023 
+Progress update meeting: Notification design and implementation done, alerts done. Currently working on notification implementation into website, landing page update. Updated information on acceptance testing. Moved two user stories to sprint 4 (admin and student search). Notification page in website will most likely be finalized early in sprint 4.
 
 ## Meeting #6 March 24th 2023 (TA meeting)
 Updated progress. Core features are almost done, need to finalize notification page. Will need to look into SonarQube for code analysis for next sprint.
