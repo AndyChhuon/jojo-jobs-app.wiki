@@ -31,6 +31,8 @@ We will be working on more user stories as time goes on.
 Update progress meeting: Need make the design more cohesive and finish the student profile and apply user stories. User story 4 is completed.
 - Landing page done by Kevin, will need a redesign to fit website.
 - Addition of notification center as a feature, will be done by Tanzila and Hanyu
+
+
 User story 6: As a user, I want to have a page where I can see my notifications
    
 Story points: 8
@@ -48,6 +50,8 @@ General team updates.
 - Student creation page image edit was fixed
 
 Another user story was added:
+
+
 User story 7: As a user, I should only be able to login if my credentials are correct
 
 Story points: 5
