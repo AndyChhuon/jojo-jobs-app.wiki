@@ -10,7 +10,7 @@
 ## Things to do:
 ### a) Design and implement a terms and conditions page
  * Design a page matching the style of the current website (Tanzila/Hanyu)
- * * you can follow this design: https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#summary 
+   * you can follow this design: https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#summary 
  * Implement in HTML/CSS(Tanzila/Hanyu)
  * Implement page in react js and less css to add to website
  * Link page to hyperlink in signup page
